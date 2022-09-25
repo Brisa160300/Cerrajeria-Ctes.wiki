@@ -25,7 +25,7 @@
 (Breve descripción del proyecto)
 
 ## Alcance del Proyecto
-(Especificar el alcance del proyecto. Cuales son los limites del trabajo.)
+Se plantea que esta aplicación constara de un asistente virtual o también denominado chatbot que permitirá a los usuarios realizar reserva de turnos para atención, pudiendo elegir entre las diferentes horarios y sucursales disponibles, también podrán ver sus  facturas y realizar consultas sobre los diferentes servicios ofrecidos por la empresa, permitiendo a los clientes tener un conocimiento de los servicios que se ofrece, una descripción de los mismos y costos estimados para así poder brindar una mejor atención.
 
 # CAPITULO II
 (Marco teórico. Acá se debe explicar brevemente los conceptos sobre los temas técnicos de los motores de bases de datos que se asignó a cada grupo)
