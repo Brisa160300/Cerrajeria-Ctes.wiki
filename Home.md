@@ -37,7 +37,7 @@
 (implementación)
 
 ## Diagrama del Modelo de datos
-(diagrama relacional del modelo de datos)
+![Diagrama de Proyecto](https://user-images.githubusercontent.com/114361493/192164620-24449181-fb4f-4eb4-bacd-8ed936d6ef28.png)
 
 ## Entidades
 (descripción de las tablas)
