@@ -14,10 +14,10 @@
 
 **Integrantes Grupo 19**
 
-•	Resoagli, Gaston
-•	Rios, Brisa Abigail
-•	Sanchez Duete, Osvaldo Mauricio
-•	Vallejos Salgado, Azul Maia
+* Resoagli, Gaston
+* Rios, Brisa Abigail
+* Sanchez Duete, Osvaldo Mauricio
+* Vallejos Salgado, Azul Maia
 
 
 # CAPITULO I
