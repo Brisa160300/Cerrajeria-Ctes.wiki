@@ -9,7 +9,7 @@
 <h3> Año 2022 </h3>
 <h3> Base de Datos de Cerrajeria Ctes</h3>
 
-<h3> CerrajeriaCtes </h3>
+<h3> Cerrajeria Ctes </h3>
 </div>
 
 **Integrantes Grupo 19**
