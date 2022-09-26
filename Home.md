@@ -70,9 +70,6 @@ Esta aplicación busca agilizar la gestión de la empresa para la atenciones en 
 ---------------------
 ![image](https://user-images.githubusercontent.com/83188201/192174578-fa0ef482-fc93-46e0-89e9-29707a5447dc.png)
 
-
-(descripción de las tablas)
-
 ## Diccionario de datos
 (descripción de los atributos de cada tabla)
 
