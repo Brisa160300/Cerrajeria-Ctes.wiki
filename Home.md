@@ -42,34 +42,39 @@ Esta aplicación busca agilizar la gestión de la empresa para la atenciones en 
 ![Diagrama de Proyecto](https://user-images.githubusercontent.com/114361493/192164620-24449181-fb4f-4eb4-bacd-8ed936d6ef28.png)
 
 ## Entidades
+![image](https://user-images.githubusercontent.com/83188201/192174429-f8acdf2f-253c-47b4-9bf9-96038725c713.png)
+----------------------
+![image](https://user-images.githubusercontent.com/83188201/192174443-7624d13b-1168-4509-96d5-8736f5dc20d8.png)
+----------------------
+![image](https://user-images.githubusercontent.com/83188201/192174458-d13f762b-89f0-40ce-89a9-d2f5637755f1.png)
+----------------------
+![image](https://user-images.githubusercontent.com/83188201/192174472-c8987810-d433-46b4-afbc-299208e94e81.png)
+----------------------
+![image](https://user-images.githubusercontent.com/83188201/192174482-5a2f0745-b0a7-4a08-a35d-23f12638280e.png)
+----------------------
+![image](https://user-images.githubusercontent.com/83188201/192174507-1f635429-b4a5-4741-b0fa-461305b78f79.png)
+----------------------
+![image](https://user-images.githubusercontent.com/83188201/192174513-30f72b5f-42d0-4640-8e5f-c2448e508bba.png)
+----------------------
+![image](https://user-images.githubusercontent.com/83188201/192174523-5f125e58-e3b3-4c29-8ab0-05ac2f29efa2.png)
+----------------------
+![image](https://user-images.githubusercontent.com/83188201/192174528-bda0edf4-470a-400c-8fd5-5e9b454a058e.png)
+----------------------
+![image](https://user-images.githubusercontent.com/83188201/192174540-4fb2e12a-35f2-4219-a602-a90410e8248c.png)
+----------------------
+![image](https://user-images.githubusercontent.com/83188201/192174557-3b1c0504-ef73-4a42-9bba-d63d87ae0fd8.png)
+----------------------
+![image](https://user-images.githubusercontent.com/83188201/192174567-990ebd27-dac1-4f67-916f-4d23eb412db5.png)
+----------------------
+![image](https://user-images.githubusercontent.com/83188201/192174574-cb5f0a22-7ab9-46c4-8629-4924358fc8b7.png)
+---------------------
+![image](https://user-images.githubusercontent.com/83188201/192174578-fa0ef482-fc93-46e0-89e9-29707a5447dc.png)
+
+
 (descripción de las tablas)
 
 ## Diccionario de datos
-![WhatsApp Image 2022-09-25 at 17 37 57](https://user-images.githubusercontent.com/114363534/192174018-f836c420-58c8-4557-aef8-9ca8a1d438a5.jpeg)
-
-![WhatsApp Image 2022-09-25 at 15 06 51](https://user-images.githubusercontent.com/114363534/192174048-f64b4c4e-9623-4679-9c7d-6e5acae7e0bc.jpeg)
-
-![3](https://user-images.githubusercontent.com/114363534/192174085-2f52396b-6d9b-48d2-9b23-8a576068cbb5.jpeg)
-
-![4](https://user-images.githubusercontent.com/114363534/192174121-b2d53e3e-fa7e-496f-bcf5-f4f770e5751a.jpeg)
-
-![5](https://user-images.githubusercontent.com/114363534/192174127-e66f0074-db91-4bd2-bd80-19a9046b1a25.jpeg)
-
-![6](https://user-images.githubusercontent.com/114363534/192174197-1682e23c-4011-4b2a-86dc-6a23581a5f20.jpeg)
-
-![7](https://user-images.githubusercontent.com/114363534/192174201-4b2f09df-ab83-48a4-bcdd-7e625392faab.jpeg)
-
-![8](https://user-images.githubusercontent.com/114363534/192174318-d3840a82-b683-4760-8738-7e95757eeb21.jpeg)
-
-![9](https://user-images.githubusercontent.com/114363534/192174325-38a9c78c-8e5d-4bc1-a8da-087a2741da2c.jpeg)
-
-![10](https://user-images.githubusercontent.com/114363534/192174412-359ce131-24a4-413e-b997-ec2e758a2916.jpeg)
-
-![11](https://user-images.githubusercontent.com/114363534/192174418-49f606a0-719a-4705-b91a-8bbada9d2923.jpeg)
-
-![12](https://user-images.githubusercontent.com/114363534/192174427-e33d50a0-b792-4fde-b63c-f755445f6e51.jpeg)
-
-
+(descripción de los atributos de cada tabla)
 
 # CAPITULO V
 (conclusiones / dificultades / desafíos o perspectivas)
