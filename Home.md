@@ -71,7 +71,30 @@ Esta aplicación busca agilizar la gestión de la empresa para la atenciones en 
 ![image](https://user-images.githubusercontent.com/83188201/192174578-fa0ef482-fc93-46e0-89e9-29707a5447dc.png)
 
 ## Diccionario de datos
-(descripción de los atributos de cada tabla)
+![1](https://user-images.githubusercontent.com/114363534/192174758-28487363-4440-4fa9-9550-4301d2e75a2d.jpeg)
+
+![2](https://user-images.githubusercontent.com/114363534/192174767-4a00b9ee-9e75-4bad-b65f-899d6ac897cb.jpeg)
+
+![3](https://user-images.githubusercontent.com/114363534/192174781-db80f3d3-1a2c-4ff8-9b35-90b70586eb0e.jpeg)
+
+![4](https://user-images.githubusercontent.com/114363534/192174791-5ea130f5-84ca-424e-bfe8-237e93a12c7c.jpeg)
+
+![5](https://user-images.githubusercontent.com/114363534/192174793-468c60ec-604c-4eec-aebb-3ae257ea525c.jpeg)
+
+![6](https://user-images.githubusercontent.com/114363534/192174799-85f97b35-ce3f-4931-89a8-6c68e179258f.jpeg)
+
+![7](https://user-images.githubusercontent.com/114363534/192174827-5d22fc9a-53aa-47bc-be0b-347cbfd55db8.jpeg)
+
+![8](https://user-images.githubusercontent.com/114363534/192174829-59dafd43-18d8-4a13-afa8-198c08e4f048.jpeg)
+
+![9](https://user-images.githubusercontent.com/114363534/192174834-3baa13b6-ffc1-4248-b156-d381c2ddd95d.jpeg)
+
+![10](https://user-images.githubusercontent.com/114363534/192174839-afb5a8e5-07b0-4931-8b3c-b9b9ba4ccfcc.jpeg)
+
+![11](https://user-images.githubusercontent.com/114363534/192174847-fe6956b9-946a-48a7-af6b-c7fc83ec4d60.jpeg)
+
+![12](https://user-images.githubusercontent.com/114363534/192174856-31ba6b5d-8768-46e6-8841-3a9aa02f6e60.jpeg)
+
 
 # CAPITULO V
 (conclusiones / dificultades / desafíos o perspectivas)
