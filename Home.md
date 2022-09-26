@@ -45,7 +45,31 @@ Esta aplicación busca agilizar la gestión de la empresa para la atenciones en 
 (descripción de las tablas)
 
 ## Diccionario de datos
-(descripción de los atributos de cada tabla)
+![WhatsApp Image 2022-09-25 at 17 37 57](https://user-images.githubusercontent.com/114363534/192174018-f836c420-58c8-4557-aef8-9ca8a1d438a5.jpeg)
+
+![WhatsApp Image 2022-09-25 at 15 06 51](https://user-images.githubusercontent.com/114363534/192174048-f64b4c4e-9623-4679-9c7d-6e5acae7e0bc.jpeg)
+
+![3](https://user-images.githubusercontent.com/114363534/192174085-2f52396b-6d9b-48d2-9b23-8a576068cbb5.jpeg)
+
+![4](https://user-images.githubusercontent.com/114363534/192174121-b2d53e3e-fa7e-496f-bcf5-f4f770e5751a.jpeg)
+
+![5](https://user-images.githubusercontent.com/114363534/192174127-e66f0074-db91-4bd2-bd80-19a9046b1a25.jpeg)
+
+![6](https://user-images.githubusercontent.com/114363534/192174197-1682e23c-4011-4b2a-86dc-6a23581a5f20.jpeg)
+
+![7](https://user-images.githubusercontent.com/114363534/192174201-4b2f09df-ab83-48a4-bcdd-7e625392faab.jpeg)
+
+![8](https://user-images.githubusercontent.com/114363534/192174318-d3840a82-b683-4760-8738-7e95757eeb21.jpeg)
+
+![9](https://user-images.githubusercontent.com/114363534/192174325-38a9c78c-8e5d-4bc1-a8da-087a2741da2c.jpeg)
+
+![10](https://user-images.githubusercontent.com/114363534/192174412-359ce131-24a4-413e-b997-ec2e758a2916.jpeg)
+
+![11](https://user-images.githubusercontent.com/114363534/192174418-49f606a0-719a-4705-b91a-8bbada9d2923.jpeg)
+
+![12](https://user-images.githubusercontent.com/114363534/192174427-e33d50a0-b792-4fde-b63c-f755445f6e51.jpeg)
+
+
 
 # CAPITULO V
 (conclusiones / dificultades / desafíos o perspectivas)
