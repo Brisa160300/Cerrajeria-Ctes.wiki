@@ -39,7 +39,7 @@ Esta aplicación busca agilizar la gestión de la empresa para la atenciones en 
 (implementación)
 
 ## Diagrama del Modelo de datos
-![Diagrama de Proyecto](https://user-images.githubusercontent.com/114361493/192164620-24449181-fb4f-4eb4-bacd-8ed936d6ef28.png)
+![Diagrama de Proyecto](https://user-images.githubusercontent.com/114361493/192177029-7392c58a-400a-4c26-b16d-ea63d9660548.png)
 
 ## Entidades
 ![image](https://user-images.githubusercontent.com/83188201/192174429-f8acdf2f-253c-47b4-9bf9-96038725c713.png)
