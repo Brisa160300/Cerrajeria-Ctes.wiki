@@ -79,7 +79,7 @@ Esta aplicación busca agilizar la gestión de la empresa para la atenciones en 
 
 ![4](https://user-images.githubusercontent.com/114363534/192174791-5ea130f5-84ca-424e-bfe8-237e93a12c7c.jpeg)
 
-![5](https://user-images.githubusercontent.com/114363534/192174793-468c60ec-604c-4eec-aebb-3ae257ea525c.jpeg)
+![5](https://user-images.githubusercontent.com/114361493/193357791-230f62e4-de20-4b8b-87e0-d6a4982d140e.png)
 
 ![6](https://user-images.githubusercontent.com/114363534/192174799-85f97b35-ce3f-4931-89a8-6c68e179258f.jpeg)
 
