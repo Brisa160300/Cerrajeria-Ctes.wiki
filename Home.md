@@ -34,6 +34,23 @@ Esta aplicación busca agilizar la gestión de la empresa para la atenciones en 
 
 # CAPITULO III
 (metodología / herramientas)
+## Herramientas 
+Para el desarrollo del presente proyecto se emplearon diversas herramientas que se detallarán a continuación. 
+
+### Vertabelo: Es una herramienta de diseño de base de datos visual, solo admite el modelado de datos físicos. Ofrece generación de SQL, ingeniería inversa, soporte de trabajo en equipo, enlace público al modelo, control de versiones del modelo e importación / exportación en formato XML. Este programa fue empleado para diseñar el Diagrama de Modelo de Datos, así como para generar y exportar el diccionario de datos.
+
+### SQL Server Management Studio:
+Es una aplicación de software lanzada por primera vez con Microsoft SQL Server 2005 que se utiliza para configurar, manejar, desplegar, actualizar y administrar una instancia SQL Server. Se empleo esta herramienta pata el diseño de la base de datos debido a su interfaz que cuenta con un diseño simple e instrucciones que son bastante amigable para el usuario.
+
+### Microsoft SQL Server 2008 R2 SP2 - Express Edition: 
+Es una edición gratuita y que cuanta con la mayoría de las características de SQL Server, admite una amplia variedad de aplicaciones de procesamiento de transacciones, inteligencia empresarial y análisis en entornos informáticos corporativos, resulta idónea para aprender, desarrollar y activar pequeñas aplicaciones de servidor, web y de escritorio, así como para su redistribución a través de ISV.
+
+### Google Docs: 
+Es un software informático orientado al procesamiento de textos, es una de las aplicaciones más utilizadas a la hora de trabajar con documentos digitales, este programa cuenta con funcionalidades que permiten trabajar sobre un mismo documento simultáneamente, y debido a esto es por lo cual se seleccionó para la elaboración de nuestro informe de trabajo.
+
+### GitHub: 
+Es un servicio basado en la nueve que aloja un sistema de control de versiones(VCS) llamados GIT. Lo que permite a los desarrolladores colaborar y realizar cambios en proyectos compartidos, a la vez que mantienen un seguimiento detallado de su progreso. Estas características destacadas fueron la razón por la se decidió usar este medio para el desarrollo de la wiki solicitada en el proyecto.
+
 
 # CAPITULO IV
 (implementación)
