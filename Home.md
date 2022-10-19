@@ -1,24 +1,19 @@
 <div align="center">
 <h1> PRESENTACIÓN </h1>
 <h3> PROYECTO DE ESTUDIO BASES DE DATOS I </h3>
-
 <h3> Licenciatura en Sistemas de Información </h3>
-<h3> Facultad de Ciencias Exactas y Naturales y Agrimensura </h3>
 <h3> Universidad Nacional del Nordeste </h3>
-
+<h3> Facultad de Ciencias Exactas y Naturales y Agrimensura </h3>
 <h3> Año 2022 </h3>
 <h3> Base de Datos de Cerrajeria Ctes</h3>
-
 <h3> Cerrajeria Ctes </h3>
 </div>
-
 **Integrantes Grupo 19**
 
 * Resoagli, Gaston
 * Rios, Brisa Abigail
 * Sanchez Duete, Osvaldo Mauricio
 * Vallejos Salgado, Azul Maia
-
 
 # CAPITULO I
 ## Descripción del Proyecto
@@ -37,7 +32,8 @@ Esta aplicación busca agilizar la gestión de la empresa para la atenciones en 
 ## Herramientas 
 Para el desarrollo del presente proyecto se emplearon diversas herramientas que se detallarán a continuación. 
 
-### Vertabelo: Es una herramienta de diseño de base de datos visual, solo admite el modelado de datos físicos. Ofrece generación de SQL, ingeniería inversa, soporte de trabajo en equipo, enlace público al modelo, control de versiones del modelo e importación / exportación en formato XML. Este programa fue empleado para diseñar el Diagrama de Modelo de Datos, así como para generar y exportar el diccionario de datos.
+### Vertabelo: 
+Es una herramienta de diseño de base de datos visual, solo admite el modelado de datos físicos. Ofrece generación de SQL, ingeniería inversa, soporte de trabajo en equipo, enlace público al modelo, control de versiones del modelo e importación / exportación en formato XML. Este programa fue empleado para diseñar el Diagrama de Modelo de Datos, así como para generar y exportar el diccionario de datos.
 
 ### SQL Server Management Studio:
 Es una aplicación de software lanzada por primera vez con Microsoft SQL Server 2005 que se utiliza para configurar, manejar, desplegar, actualizar y administrar una instancia SQL Server. Se empleo esta herramienta pata el diseño de la base de datos debido a su interfaz que cuenta con un diseño simple e instrucciones que son bastante amigable para el usuario.
