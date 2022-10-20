@@ -25,7 +25,20 @@ Esta aplicación busca agilizar la gestión de la empresa para la atenciones en 
 <p align="justify"> Se plantea que esta aplicación constara de un asistente virtual o también denominado chatbot que permitirá a los usuarios realizar reserva de turnos para atención, pudiendo elegir entre las diferentes horarios y sucursales disponibles, también podrán ver sus  facturas y realizar consultas sobre los diferentes servicios ofrecidos por la empresa, permitiendo a los clientes tener un conocimiento de los servicios que se ofrece, una descripción de los mismos y costos estimados para así poder brindar una mejor atención.</p>
 
 # CAPITULO II
-(Marco teórico. Acá se debe explicar brevemente los conceptos sobre los temas técnicos de los motores de bases de datos que se asignó a cada grupo)
+## Disparadores(Triggers)
+Un trigger o disparador es una funcionalidad que la base de datos ejecuta de manera automática al realizar cualquier operación de tipo insert, update o delete en una tabla, vista o consulta SQL (sobre una tabla o vista). Para un disparador se puede definir el orden de activación, ya sea antes (BEFORE) o después (AFTER) del evento.
+
+## Transacciones:
+Las transacciones son un tipo de operación que permite agrupar un conjunto determinado de tareas en una sola unidad de ejecución. Cada transacción comienza con una tarea específica y sólo finaliza cuando todas las tareas contenidas en la sentencias agrupadas finalizan con éxito; en caso de fallar cualquier tarea, toda la transacción falla. Debido a esto es que las transacciones solo tienen dos resultados, éxito o fracaso.
+Los objetivo principales de este tipo de operación son proporcionar secuencias de trabajo que sean fiables para de esa manera tener una rápida recuperación ante los errores y mantener una base de datos consistente incluso frente a los fallos que pueda sufrir el sistema. También permite un aislamiento entre programas accediendo a la base de datos.
+
+##Vistas:
+Una vista es una tabla derivada de otras. Estas otras tablas pueden ser tablas base o vistas definidas previamente. Una vista no necesariamente existe en forma física, se considera una tabla virtual, al contrario de las tablas base, donde las tuplas siempre están guardadas físicamente en la base de datos. Esto limita las posibles operaciones de actualización que pueden ser aplicadas a las vistas, pero no tiene ninguna limitación al consultar una vista.
+Podemos decir que una vista es una manera de especificar una tabla a la que queremos referirnos frecuentemente, por más que no exista físicamente. Por ejemplo, si queremos obtener los datos de nuestra base datos CERRAJERIA, vamos a consultar frecuentemente por los datos de una Factura que también se relaciona con un Empleado y un Vehículo. En vez de especificar un JOIN de las tres tablas cada vez que queramos consultar los datos de las tres tablas, podemos definir una vista que traiga el resultado de estos JOINS. Entonces es posible consultar la vista que devuelve datos desde una sola tabla en vez de datos que se traen de tres tablas diferentes como fueran Empleado, Factura y Empleado.
+
+## Permisos:
+Los permisos de Motor de base de datos se administran en el nivel de servidor mediante inicios de sesión y roles de servidor, y en el nivel de base de datos mediante usuarios de base de datos y roles base de datos
+
 
 # CAPITULO III
 (metodología / herramientas)
