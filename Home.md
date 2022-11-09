@@ -33,12 +33,19 @@ Las transacciones son un tipo de operación que permite agrupar un conjunto dete
 Los objetivo principales de este tipo de operación son proporcionar secuencias de trabajo que sean fiables para de esa manera tener una rápida recuperación ante los errores y mantener una base de datos consistente incluso frente a los fallos que pueda sufrir el sistema. También permite un aislamiento entre programas accediendo a la base de datos.
 
 ## Vistas:
-Una vista es una tabla derivada de otras. Estas otras tablas pueden ser tablas base o vistas definidas previamente. Una vista no necesariamente existe en forma física, se considera una tabla virtual, al contrario de las tablas base, donde las tuplas siempre están guardadas físicamente en la base de datos. Esto limita las posibles operaciones de actualización que pueden ser aplicadas a las vistas, pero no tiene ninguna limitación al consultar una vista.
-Podemos decir que una vista es una manera de especificar una tabla a la que queremos referirnos frecuentemente, por más que no exista físicamente. Por ejemplo, si queremos obtener los datos de nuestra base datos CERRAJERIA, vamos a consultar frecuentemente por los datos de una Factura que también se relaciona con un Empleado y un Vehículo. En vez de especificar un JOIN de las tres tablas cada vez que queramos consultar los datos de las tres tablas, podemos definir una vista que traiga el resultado de estos JOINS. Entonces es posible consultar la vista que devuelve datos desde una sola tabla en vez de datos que se traen de tres tablas diferentes como fueran Empleado, Factura y Empleado.
+Las vistas (Views) son tablas derivada de otras. Es decir, tablas que no guardan ningún dato propiamente dentro de ellas. Solo muestran los datos
+que están almacenados en otras tablas (que sin existen de forma física). Se consideran como tablas virtuales, al contrario de las tablas base, donde las tuplas siempre están guardadas físicamente en la base de datos. Esto limita las posibles operaciones de actualización que pueden ser aplicadas a las vistas, pero no tiene ninguna limitación al consultar una vista.
+
+## Rutinas Almacenadas:
+Las rutinas almacenadas son procedimiento y funciones. Estas facilitan la ejecución de varias sentencias SQL haciendo una unida llamada sin tener que teclear cada una de ellas. El uso de rutinas nos permite emplear elementos de programación avanzada, como bucles y condiciones.
 
 ## Permisos:
-Los permisos de Motor de base de datos se administran en el nivel de servidor mediante inicios de sesión y roles de servidor, y en el nivel de base de datos mediante usuarios de base de datos y roles base de datos
+Los permisos de Motor de base de datos se administran en el nivel de servidor mediante inicios de sesión y roles de servidor, y en el nivel de base de datos mediante usuarios de base de datos y roles base de datos.
 
+SQL server gestiona los privilegios con tres tipos de palabras clave: 
+_ * GRANT: Asigna un privilegio_
+_ * REVOKE: Retira un privilegio asignado previamente_ 
+_ * DENI: Prohíbe el uso de un privilegio particular, aunque el mismo haya sido asignado directamente o por medio de un rol_
 
 # CAPITULO III
 (metodología / herramientas)
@@ -60,66 +67,42 @@ Es un software informático orientado al procesamiento de textos, es una de las 
 ### GitHub: 
 Es un servicio basado en la nueve que aloja un sistema de control de versiones(VCS) llamados GIT. Lo que permite a los desarrolladores colaborar y realizar cambios en proyectos compartidos, a la vez que mantienen un seguimiento detallado de su progreso. Estas características destacadas fueron la razón por la se decidió usar este medio para el desarrollo de la wiki solicitada en el proyecto.
 
+### Mockaroo: 
+Es una herramienta web gratuita desde la que se pudimos generar una gran variedad de datos de prueba de manera realistas, una de las principales ventajas que ofrece esta herramienta es la de exportar estos datos generados en formato CSV, Tab-Delimited, JSON, SQL, Excel y DBUnit XML.
+
 
 # CAPITULO IV
-(implementación)
 
 ## Diagrama del Modelo de datos
-![Diagrama de Proyecto](https://user-images.githubusercontent.com/114361493/192177381-a58ccaad-3c78-40c1-bd33-1905cc595dbd.png)
+![Diagrama ERS](https://user-images.githubusercontent.com/114361493/200949450-0ec3a164-1a0b-495b-bef0-acd402ebe239.png)
 
 ## Entidades
-![image](https://user-images.githubusercontent.com/83188201/192174429-f8acdf2f-253c-47b4-9bf9-96038725c713.png)
-----------------------
-![image](https://user-images.githubusercontent.com/83188201/192174443-7624d13b-1168-4509-96d5-8736f5dc20d8.png)
-----------------------
-![image](https://user-images.githubusercontent.com/83188201/192174458-d13f762b-89f0-40ce-89a9-d2f5637755f1.png)
-----------------------
-![image](https://user-images.githubusercontent.com/83188201/192174472-c8987810-d433-46b4-afbc-299208e94e81.png)
-----------------------
-![image](https://user-images.githubusercontent.com/83188201/192174482-5a2f0745-b0a7-4a08-a35d-23f12638280e.png)
-----------------------
-![image](https://user-images.githubusercontent.com/83188201/192843276-04fd2887-f351-4f9e-bc92-79aaa39cc230.png)
-----------------------
-![image](https://user-images.githubusercontent.com/83188201/192174513-30f72b5f-42d0-4640-8e5f-c2448e508bba.png)
-----------------------
-![image](https://user-images.githubusercontent.com/83188201/192174523-5f125e58-e3b3-4c29-8ab0-05ac2f29efa2.png)
-----------------------
-![image](https://user-images.githubusercontent.com/83188201/192174528-bda0edf4-470a-400c-8fd5-5e9b454a058e.png)
-----------------------
-![image](https://user-images.githubusercontent.com/83188201/192174540-4fb2e12a-35f2-4219-a602-a90410e8248c.png)
-----------------------
-![image](https://user-images.githubusercontent.com/83188201/192174557-3b1c0504-ef73-4a42-9bba-d63d87ae0fd8.png)
-----------------------
-![image](https://user-images.githubusercontent.com/83188201/192174567-990ebd27-dac1-4f67-916f-4d23eb412db5.png)
-----------------------
-![image](https://user-images.githubusercontent.com/83188201/192174574-cb5f0a22-7ab9-46c4-8629-4924358fc8b7.png)
----------------------
-![image](https://user-images.githubusercontent.com/83188201/192174578-fa0ef482-fc93-46e0-89e9-29707a5447dc.png)
+
+
+![Tablas_1](https://user-images.githubusercontent.com/114361493/200950949-e2f767f0-feef-459e-a01f-b18a127f13c5.jpeg)
+
+   ![Tablas_2 ](https://user-images.githubusercontent.com/114361493/200952062-1a094c3b-cc5f-4f48-802b-c9f4ae260ce8.jpeg)
+
+  
+   ![Tablas_3 ](https://user-images.githubusercontent.com/114361493/200951974-d70c60a3-52b0-422d-a46b-b611067d454c.jpeg)
+
+
 
 ## Diccionario de datos
-![1](https://user-images.githubusercontent.com/114363534/192174758-28487363-4440-4fa9-9550-4301d2e75a2d.jpeg)
-
-![2](https://user-images.githubusercontent.com/114363534/192174767-4a00b9ee-9e75-4bad-b65f-899d6ac897cb.jpeg)
-
-![3](https://user-images.githubusercontent.com/114363534/192174781-db80f3d3-1a2c-4ff8-9b35-90b70586eb0e.jpeg)
-
-![4](https://user-images.githubusercontent.com/114363534/192174791-5ea130f5-84ca-424e-bfe8-237e93a12c7c.jpeg)
-
-![5](https://user-images.githubusercontent.com/114361493/193357791-230f62e4-de20-4b8b-87e0-d6a4982d140e.png)
-
-![6](https://user-images.githubusercontent.com/114363534/192174799-85f97b35-ce3f-4931-89a8-6c68e179258f.jpeg)
-
-![7](https://user-images.githubusercontent.com/114363534/192174827-5d22fc9a-53aa-47bc-be0b-347cbfd55db8.jpeg)
-
-![8](https://user-images.githubusercontent.com/114363534/192174829-59dafd43-18d8-4a13-afa8-198c08e4f048.jpeg)
-
-![9](https://user-images.githubusercontent.com/114363534/192174834-3baa13b6-ffc1-4248-b156-d381c2ddd95d.jpeg)
-
-![10](https://user-images.githubusercontent.com/114363534/192174839-afb5a8e5-07b0-4931-8b3c-b9b9ba4ccfcc.jpeg)
-
-![11](https://user-images.githubusercontent.com/114363534/192174847-fe6956b9-946a-48a7-af6b-c7fc83ec4d60.jpeg)
-
-![12](https://user-images.githubusercontent.com/114363534/192174856-31ba6b5d-8768-46e6-8841-3a9aa02f6e60.jpeg)
+![Tablas (1)](https://user-images.githubusercontent.com/114361493/200949814-4b4082a4-d5e0-4f83-9f05-a9e29b9719ee.jpeg)
+![Tablas (2)](https://user-images.githubusercontent.com/114361493/200949819-5e1dfcd8-3a4e-418e-84ee-3a7141e35173.jpeg)
+![Tablas (3)](https://user-images.githubusercontent.com/114361493/200949824-fb31383b-e776-4b47-87e9-9fe436e7b835.jpeg)
+![Tablas (4)](https://user-images.githubusercontent.com/114361493/200949826-690a49db-26f4-4b28-9e52-b81d48b569f0.jpeg)
+![Tablas (5)](https://user-images.githubusercontent.com/114361493/200949831-ddbc1bf3-34a5-4e0b-9fde-460713cd9dd3.jpeg)
+![Tablas (6)](https://user-images.githubusercontent.com/114361493/200949835-9befc935-dcbe-4ef4-8010-4eccd2191c50.jpeg)
+![Tablas (7)](https://user-images.githubusercontent.com/114361493/200949837-92236c4e-e6cf-407f-a07a-6b25e4b393b8.jpeg)
+![Tablas (8)](https://user-images.githubusercontent.com/114361493/200949840-9ec55157-f0f0-497c-aa2b-ee9e8e97aeee.jpeg)
+![Tablas (9)](https://user-images.githubusercontent.com/114361493/200949844-581fe330-62f8-4585-89db-ee1d7db3fc68.jpeg)
+![Tablas (10)](https://user-images.githubusercontent.com/114361493/200949793-832837e4-cd1e-4191-a5ba-054f33185090.jpeg)
+![Tablas (11)](https://user-images.githubusercontent.com/114361493/200949798-a47675b7-8554-46f4-9b52-171b0d62c154.jpeg)
+![Tablas (12)](https://user-images.githubusercontent.com/114361493/200949802-3f4ecfc4-d7a6-4df8-b2c6-7c6f7da1a078.jpeg)
+![Tablas (13)](https://user-images.githubusercontent.com/114361493/200949805-1aa0d510-4631-4de7-9401-9f6eac717a75.jpeg)
+![Table (14)](https://user-images.githubusercontent.com/114361493/200949810-b6cb8f02-1164-42dd-92a7-d353f06f0e18.jpeg)
 
 
 # CAPITULO V
