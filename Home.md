@@ -48,7 +48,8 @@ _ * REVOKE: Retira un privilegio asignado previamente_
 _ * DENI: Prohíbe el uso de un privilegio particular, aunque el mismo haya sido asignado directamente o por medio de un rol_
 
 # CAPITULO III
-(metodología / herramientas)
+La realización del proyecto se llevó a cabo en su mayor parte mediante comunicaciones virtuales tales como reuniones por meet para facilitar la disponibilidad de todos los integrantes del grupo, en estas reuniones es donde se dividieron y asignaron las partes del trabajo a los diferentes miembros del equipo tales como desarrollo de los diagramas, wiki, readme, script, correcciones de errores, entre otros casos, verificando control y cumplimiento de todo lo realizado. Los diversos medios de comunicación nos facilitaron el compartir y el desarrollo de la base de datos.
+
 ## Herramientas 
 Para el desarrollo del presente proyecto se emplearon diversas herramientas que se detallarán a continuación. 
 
