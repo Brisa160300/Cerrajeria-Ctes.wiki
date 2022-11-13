@@ -44,9 +44,9 @@ Las rutinas almacenadas son procedimiento y funciones. Estas facilitan la ejecuc
 Los permisos de Motor de base de datos se administran en el nivel de servidor mediante inicios de sesión y roles de servidor, y en el nivel de base de datos mediante usuarios de base de datos y roles base de datos.
 
 SQL server gestiona los privilegios con tres tipos de palabras clave: 
-_ * GRANT: Asigna un privilegio_
-_ * REVOKE: Retira un privilegio asignado previamente_ 
-_ * DENI: Prohíbe el uso de un privilegio particular, aunque el mismo haya sido asignado directamente o por medio de un rol_
+* GRANT: Asigna un privilegio
+* REVOKE: Retira un privilegio asignado previamente
+* DENI: Prohíbe el uso de un privilegio particular, aunque el mismo haya sido asignado directamente o por medio de un rol
 
 # CAPITULO III
 La realización del proyecto se llevó a cabo en su mayor parte mediante comunicaciones virtuales tales como reuniones por meet para facilitar la disponibilidad de todos los integrantes del grupo, en estas reuniones es donde se dividieron y asignaron las partes del trabajo a los diferentes miembros del equipo tales como desarrollo de los diagramas, wiki, readme, script, correcciones de errores, entre otros casos, verificando control y cumplimiento de todo lo realizado. Los diversos medios de comunicación nos facilitaron el compartir y el desarrollo de la base de datos.
@@ -75,45 +75,51 @@ Es una herramienta web gratuita desde la que se pudimos generar una gran varieda
 
 # CAPITULO IV
 
-## Diagrama del Modelo de datos
-![Diagrama ERS](https://user-images.githubusercontent.com/114361493/200949450-0ec3a164-1a0b-495b-bef0-acd402ebe239.png)
+![DIAGRAMA FINAL](https://user-images.githubusercontent.com/114361493/201536569-2f2a1f3d-59eb-4b68-b64b-c14f1b74614f.png)
 
 ## Entidades
-
-
-![Tablas_1](https://user-images.githubusercontent.com/114361493/200950949-e2f767f0-feef-459e-a01f-b18a127f13c5.jpeg)
-
-   ![Tablas_2 ](https://user-images.githubusercontent.com/114361493/200952062-1a094c3b-cc5f-4f48-802b-c9f4ae260ce8.jpeg)
-
-  
-   ![Tablas_3 ](https://user-images.githubusercontent.com/114361493/200951974-d70c60a3-52b0-422d-a46b-b611067d454c.jpeg)
-
+![TABLA FINAL](https://user-images.githubusercontent.com/114361493/201536621-574fb6fc-bda5-40ff-8d46-55f5343914d9.jpeg)
 
 
 ## Diccionario de datos
-![Tablas (1)](https://user-images.githubusercontent.com/114361493/200949814-4b4082a4-d5e0-4f83-9f05-a9e29b9719ee.jpeg)
-![Tablas (2)](https://user-images.githubusercontent.com/114361493/200949819-5e1dfcd8-3a4e-418e-84ee-3a7141e35173.jpeg)
-![Tablas (3)](https://user-images.githubusercontent.com/114361493/200949824-fb31383b-e776-4b47-87e9-9fe436e7b835.jpeg)
-![Tablas (4)](https://user-images.githubusercontent.com/114361493/200949826-690a49db-26f4-4b28-9e52-b81d48b569f0.jpeg)
-![Tablas (5)](https://user-images.githubusercontent.com/114361493/200949831-ddbc1bf3-34a5-4e0b-9fde-460713cd9dd3.jpeg)
-![Tablas (6)](https://user-images.githubusercontent.com/114361493/200949835-9befc935-dcbe-4ef4-8010-4eccd2191c50.jpeg)
-![Tablas (7)](https://user-images.githubusercontent.com/114361493/200949837-92236c4e-e6cf-407f-a07a-6b25e4b393b8.jpeg)
-![Tablas (8)](https://user-images.githubusercontent.com/114361493/200949840-9ec55157-f0f0-497c-aa2b-ee9e8e97aeee.jpeg)
-![Tablas (9)](https://user-images.githubusercontent.com/114361493/200949844-581fe330-62f8-4585-89db-ee1d7db3fc68.jpeg)
-![Tablas (10)](https://user-images.githubusercontent.com/114361493/200949793-832837e4-cd1e-4191-a5ba-054f33185090.jpeg)
-![Tablas (11)](https://user-images.githubusercontent.com/114361493/200949798-a47675b7-8554-46f4-9b52-171b0d62c154.jpeg)
-![Tablas (12)](https://user-images.githubusercontent.com/114361493/200949802-3f4ecfc4-d7a6-4df8-b2c6-7c6f7da1a078.jpeg)
-![Tablas (13)](https://user-images.githubusercontent.com/114361493/200949805-1aa0d510-4631-4de7-9401-9f6eac717a75.jpeg)
-![Table (14)](https://user-images.githubusercontent.com/114361493/200949810-b6cb8f02-1164-42dd-92a7-d353f06f0e18.jpeg)
+![diccionario_cropped_01](https://user-images.githubusercontent.com/114361493/201536687-7b14076d-0018-4c0e-8149-0e60ab496b5c.jpeg)
+![diccionario_cropped_02](https://user-images.githubusercontent.com/114361493/201536689-bc778813-c804-4ddc-a240-3c6e356d7a94.jpeg)
+![diccionario_cropped_03](https://user-images.githubusercontent.com/114361493/201536692-0b54dcab-b894-4a00-89ef-971e62c350f4.jpeg)
+![diccionario_cropped_04](https://user-images.githubusercontent.com/114361493/201536698-c06ca8b9-8a19-4ae3-9397-1ee733ef3945.jpeg)
+![diccionario_cropped_05](https://user-images.githubusercontent.com/114361493/201536665-b3657e40-e2e4-49fd-ba76-a1f77c6ea4a3.jpeg)
+![diccionario_cropped_06](https://user-images.githubusercontent.com/114361493/201536666-2a13a727-0912-454d-9c12-6c3485623dad.jpeg)
+![diccionario_cropped_07](https://user-images.githubusercontent.com/114361493/201536670-7c46724b-3685-4cde-8c29-fc44e600c825.jpeg)
+![diccionario_cropped_08](https://user-images.githubusercontent.com/114361493/201536680-add41c88-b359-49b4-a542-f623adaab0ef.jpeg)
+![diccionario_cropped_09](https://user-images.githubusercontent.com/114361493/201536685-3a88bf37-b731-410e-92e4-7adc883623bb.jpeg)
+![diccionario_cropped_10](https://user-images.githubusercontent.com/114361493/201537082-24bab952-5e3e-441f-946b-c03f317a3031.jpeg)
+![diccionario_cropped_10](https://user-images.githubusercontent.com/114361493/201537082-24bab952-5e3e-441f-946b-c03f317a3031.jpeg)
+![diccionario_cropped_11](https://user-images.githubusercontent.com/114361493/201536844-32cb62bf-cef5-46c4-870f-a933cbb477a0.jpeg)
+![diccionario_cropped_12](https://user-images.githubusercontent.com/114361493/201536860-a47b716a-3a78-4c87-8632-c7cdab8bd296.jpeg)
+![diccionario_cropped_13](https://user-images.githubusercontent.com/114361493/201536712-8547fe45-e26d-4d2b-8feb-8acfee18a3cf.jpeg)
+![diccionario_cropped_14](https://user-images.githubusercontent.com/114361493/201536752-1a27f34f-c80b-42f2-a101-786a1d52048b.jpeg)
+
 
 
 # CAPITULO V
-(conclusiones / dificultades / desafíos o perspectivas)
+# Conclusión
+Después de realizar este trabajo pudimos concluir que las bases de datos son un pilar fundamental para el desarrollo de softwares y el desarrollo del presente trabajo permitió ampliar nuestro conocimiento sobre este tema que de gran importancia para lograr conseguir seguridad informática y mantener la integridad de los datos. Cabe mencionar que hubo ciertos inconvenientes vinculados a la organización del tiempo por cuestiones de horario entre los integrantes, el desarrollo del diagrama,  y el desarrollo de ciertas funciones del script, pero pudieron solventarse.
 
-# BIBLIOGRAFÍA
-(material de lectura/consulta que se utilizó para el desarrollo del trabajo)
+## Bibliografía
+Andy Oppel, Robert Sheldon (2009), _Fundamentos de SQL_ 
+<br>
+Claudia Isabel Dedollado Amaya, Claudia Tovar Gonzales, David Rey Garcia Cedillo, Felipe Tijerina (2019), _Manual SQL Server - Transact SQL Básico/Avandado_ 
+</br>
 
-# ANEXO
-## Videos
-## Script SQL
-## Documentación complementaria
+## Referencias
+https://mockaroo.com/
+<br>
+https://docs.microsoft.com/es-es/sql/t-sql/statements/grant-object-permissions-transact-sql?view=sql-server-ver15
+<br>
+http://ing-sistemas.com/2017/05/04/transacciones-en-sql-server/ <br>
+https://learn.microsoft.com/en-us/sql/t-sql/statements/create-procedure-transact-sql?view=sql-server-ver16 <br>
+https://www.dataprix.com/es/forum/microsoft-sql-server/crear-sql-server-un-rol-adicional-ejecutar-stored-procedures
+<br>
+https://docs.microsoft.com/es-es/sql/relational-databases/security/authentication-access/database-level-roles?view=sql-server-ver15
+<br>
+https://docs.microsoft.com/es-es/sql/relational-databases/security/permissions-database-engine?view=sql-server-ver15
+
